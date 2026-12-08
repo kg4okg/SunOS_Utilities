@@ -1,0 +1,3 @@
+#!/bin/bash
+
+genisoimage -r -no-split-symlink-components -no-split-symlink-fields -V "SunOS 4 Utils" -o sunos4utils.iso items
