@@ -1,0 +1,10 @@
+#!/bin/bash
+
+FILE="$1"
+
+START=`grep -n \#\! $FILE | head -1 | cut -d: -f1`
+LINES=`wc -l $FILE|awk '{ print $1 }'`
+
+SHOW=$(( ${LINES}-${START} ))
+
+tail -${SHOW} $FILE | sh
