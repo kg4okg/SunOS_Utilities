@@ -13,7 +13,5 @@ comp.sources.unix - This is an archive if usenet articles containing various sou
 
 packages -          Here we have binary packages (tarballs really) of utilities I have already built under SunOS. They should be ready to be installed.
 
-src -               This contains the directory trees of utilities that have been extracted and built.
-
 tarballs -          Here you will find tarballs for source trees that have been extracted from the usenet archive, or found elsewhere.
                     These are the original source trees  for each utility.
