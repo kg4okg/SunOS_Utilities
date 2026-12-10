@@ -8,10 +8,11 @@ First, the mkcd script can be used to generate a CD image of the contents under 
 
 Under the items directory you'll find:
 
-comp.sources.unix - This is an archive if usenet articles containing various sources for utilities. There is an extract script there as well but
-                    it really doesn't work very reliably so use with caution.
+comp.sources.unix - This is an archive of usenet articles containing various sources for utilities. There is an
+                    extract script there as well but it really doesn't work very reliably so use with caution.
 
-packages -          Here we have binary packages (tarballs really) of utilities I have already built under SunOS. They should be ready to be installed.
+packages -          Here we have binary packages (tarballs really) of utilities I have already built under SunOS.
+                    They should be ready to be installed. Be sure to be in / when you extract them.
 
-tarballs -          Here you will find tarballs for source trees that have been extracted from the usenet archive, or found elsewhere.
-                    These are the original source trees  for each utility.
+tarballs -          Here you will find tarballs for source trees that have been extracted from the usenet archive,
+                    or found elsewhere.  These are the original source trees  for each utility.
