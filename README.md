@@ -14,5 +14,7 @@ comp.sources.unix - This is an archive of usenet articles containing various sou
 packages -          Here we have binary packages (tarballs really) of utilities I have already built under SunOS.
                     They should be ready to be installed. Be sure to be in / when you extract them.
 
+patches -           A bunch of patches pertaining to SunOS 4.1.4 for various updates and also for Y2K fixes.
+
 tarballs -          Here you will find tarballs for source trees that have been extracted from the usenet archive,
                     or found elsewhere.  These are the original source trees  for each utility.
