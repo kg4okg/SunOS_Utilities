@@ -1,0 +1,50 @@
+=============< Recommended and Security Patches for Solaris 1.1.2 >================
+
+Download	README	Recommended	   Security	Description
+100444-76	README		x		 	OpenWindows 3.0: OpenWindows V3.0 Server Patch 3000-124 (1478667 bytes)
+100448-03	README		x		x	OpenWindows 3.0: loadmodule Patch (4261 bytes)
+100452-74	README		x		x	OpenWindows 3.0: XView 3.0 Patch (2644383 bytes)
+100478-02	README		x		x	OpenWindows 3.0: xlock patch (61249 bytes)
+100512-05	README		x		x	OpenWindows 3.0: libXt CTE Jumbo Patch (479115 bytes)
+100523-24	README		x		x	OpenWindows 3.0: Calendar Manager Patch (512113 bytes)
+100899-03	README		x		x	OpenWindows 3.0: libX11 patch (426004 bytes)
+102394-02	README		x		x	SunOS 4.1.4: NFS Jumbo Patch (103011 bytes)
+102414-01	README		x		x	SunOS 4.1.4: mail jumbo patch (16843 bytes)
+102436-02	README		x		 	SunOS 4.1.4: Machine soft hangs and hangs on bootup (sun4m) (41767 bytes)
+102516-06	README		x		x	SunOS 4.1.4: UFS File system Patch (646901 bytes)
+102517-05	README		x		x	SunOS 4.1.4: TCP Interface Patch (46427 bytes)
+(102544-11	README		x		x	SunOS 4.1.4: domestic (U.S. only) libc patch) - Download missing
+102545-11	README		x		x	SunOS 4.1.4: international libc patch (3180526 bytes)
+103297-02	README		x		x	SunOS 4.1.4: ping security fixes (8494 bytes)
+103824-04	README		x		x	SunOS 4.1.4: rdist security (98189 bytes)
+103833-02	README		x		x	SunOS 4.1.4: ypserv and ypxfrd security fixes (71843 bytes)
+104451-02	README		x		 	SunOS 4.1.4: tmpfs mount ignores "-o nosuid" option (2528 bytes)
+104477-04	README		x		x	SunOS 4.1.4: ftp and in.ftpd fixes (85583 bytes)
+104998-01	README		x		x	SunOS 4.1.4: talkd security fix for bufer overrun (9467 bytes)
+105150-01	README		x		 	SunOS 4.1.4: sccs Year 2000 fixes (170180 bytes)
+105260-01	README		x		x	SunOS 4.1.4: rlogin security fix (11112 bytes)
+105466-02	README		x		x	SunOS 4.1.4: Sendmail Version 8 (671703 bytes)
+106682-01	README		x		x	OpenWindows 3.0: libdeskset Patch (71403 bytes)
+
+=============< Recommended Patches for SunOS_4.1.4_Y2000 >================
+
+Download	README	Description
+100462-32	README	OpenWindows 3.0: Filemgr Patch (162707 bytes)
+100523-24	README	OpenWindows 3.0: Calendar Manager Patch (512113 bytes)
+100524-06	README	OpenWindows 3.0: Classing Engine (libce) Patch (118723 bytes)
+100638-03	README	OpenWindows 3.0: Perfmeter Patch (52830 bytes)
+100728-03	README	OpenWindows 3.0: xterm patch (129729 bytes)
+(102544		README	SunOS 4.1.4: domestic (U.S. only) libc patch) - Download missing
+102545-11	README	SunOS 4.1.4: international libc patch (3180526 bytes)
+105143-02	README	SunOS 4.1.4: /bin/date command fix for Year 2000 (10208 bytes)
+105144-01	README	SunOS 4.1.4: bar command fix for Year 2000 (140888 bytes)
+105145-03	README	SunOS 4.1.4: w command year 2000 fix (21552 bytes)
+105146-02	README	SunOS 4.1.4: passwd command Year 2000 and security fixes (22742 bytes)
+105147-01	README	SunOS 4.1.4: eeprom command Year 2000 fix for sun4 architecture (18773 bytes)
+105148-01	README	SunOS 4.1.4: accounting fixes for Year 2000 (28052 bytes)
+105149-01	README	SunOS 4.1.4: at and atq fixes for Year 2000 (27253 bytes)
+105150-01	README	SunOS 4.1.4: sccs Year 2000 fixes (170180 bytes)
+105151-01	README	SunOS 4.1.4: troff macro fixes for Year 2000 (26018 bytes)
+105152-01	README	SunOS 4.1.4: /usr/5bin/touch command Year 2000 fix (5215 bytes)
+105466-02	README	SunOS 4.1.4: Sendmail Version 8 (671703 bytes)
+106182-01	README	SunOS 4.1.4: /usr/5bin/date command fix for Year 2000 (5845 bytes)
